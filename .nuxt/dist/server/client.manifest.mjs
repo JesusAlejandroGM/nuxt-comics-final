@@ -1,0 +1,1 @@
+export { default } from "file:///S:/UNA/Arquitectura%20de%20Informaci%C3%B3n/Proyecto3_JesusGamboa/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
